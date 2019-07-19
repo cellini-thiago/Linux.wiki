@@ -1,0 +1,1 @@
+Install CentOS 7.2.1511 Minimal on the Raspberry PI 3
