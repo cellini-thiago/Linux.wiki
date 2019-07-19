@@ -1,7 +1,7 @@
 Welcome to my wiki!
 
 <li>
-<a href="https://github.com/cellini-thiago/Linux-ARM.wiki.git/Install Arch Linux | ARM Raspberry Pi 3">Install Arch Linux | ARM Raspberry Pi 3</a>
+<a href="Install Arch Linux | ARM Raspberry Pi 3">Install Arch Linux | ARM Raspberry Pi 3</a>
 </li>
 
 <li>
