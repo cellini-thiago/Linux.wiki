@@ -6,7 +6,7 @@ Use this installation if you require any of the vendor's kernel hacks, overlays,
 
 Replace **sdX** in the following instructions with the device name for the SD card as it appears on your computer.
 
-1. Start fdisk to partition the SD card:
+1. Start fdisk to partition the **SD** card:
 
 <pre><code>fdisk /dev/sdX
 </code></pre>
