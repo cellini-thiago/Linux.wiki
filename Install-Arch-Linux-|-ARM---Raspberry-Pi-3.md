@@ -8,7 +8,8 @@ Replace **sdX** in the following instructions with the device name for the SD ca
 
 1. Start fdisk to partition the SD card:
 
-`fdisk /dev/sdX`
+<pre><code>fdisk /dev/sdX
+</code></pre>
 
 2. At the fdisk prompt, delete old partitions and create a new one:
 
@@ -26,29 +27,34 @@ Replace **sdX** in the following instructions with the device name for the SD ca
 
 3. Create and mount the **FAT** filesystem:
 
-`mkfs.vfat /dev/sdX1`
-`mkdir boot`
-`mount /dev/sdX1 boot`
+<pre><code>mkfs.vfat /dev/sdX1
+mkdir boot
+mount /dev/sdX1 boot
+</code></pre>
 
 4. Create and mount the **ext4** filesystem:
 
-`mkfs.ext4 /dev/sdX2`
-`mkdir root`
-`mount /dev/sdX2 root`
+<pre><code>mkfs.ext4 /dev/sdX2
+mkdir root
+mount /dev/sdX2 root
+</code></pre>
 
 5. Download and extract the root filesystem **(as root, not via sudo)**:
 
-`wget http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-2-latest.tar.gz`
-`bsdtar -xpf ArchLinuxARM-rpi-2-latest.tar.gz -C root`
-`sync`
+<pre><code>wget http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-2-latest.tar.gz
+bsdtar -xpf ArchLinuxARM-rpi-2-latest.tar.gz -C root
+sync
+</code></pre>
 
 6. Move boot files to the first partition:
 
-`mv root/boot/* boot`
+<pre><code>mv root/boot/* boot
+</code></pre>
 
 7. Unmount the two partitions:
 
-`umount boot root`
+<pre><code>umount boot root
+</code></pre>
 
 8. Insert the **SD** card into the Raspberry Pi, connect ethernet, and apply 5V power.
 
@@ -60,9 +66,9 @@ Replace **sdX** in the following instructions with the device name for the SD ca
 
 10. Initialize the pacman keyring and populate the **Arch Linux ARM** package signing keys:
 
-`pacman-key --init`
-
-`pacman-key --populate archlinuxarm`
+<pre><code>pacman-key --init
+pacman-key --populate archlinuxarm
+</code></pre>
 
 **AArch64 Installation**
 
@@ -70,4 +76,5 @@ This provides an installation using the mainline kernel and U-Boot. Use this ins
 
 Follow the above instructions, substituting with the following tarball:
 
-`http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-3-latest.tar.gz`
+<pre><code>http://os.archlinuxarm.org/os/ArchLinuxARM-rpi-3-latest.tar.gz
+</code></pre>
